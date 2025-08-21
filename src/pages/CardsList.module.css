@@ -1,0 +1,22 @@
+.cardsList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+  .cardsList {
+    gap: 10px;
+    padding: 0px;
+    margin:0;
+  }
+
+  .cardsList > * {
+    flex: 1 1 calc(100% - 16px);
+    max-width: calc(100% - 16px);
+  }
+}
